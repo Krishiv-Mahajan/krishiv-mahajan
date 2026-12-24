@@ -29,9 +29,9 @@
 
 ## About
 
-Focused on open source infrastructure and cloud-native tooling. Currently an LFX Mentee (2026 Term 1) on Karmada, working closer to Kubernetes multi-cluster orchestration than typical application CRUD.
+Focused on open source infrastructure and cloud-native tooling. I completed the CNCF LFX Mentorship (2026 Term 1) with Karmada, working closer to Kubernetes multi-cluster orchestration than typical application CRUD.
 
-I enjoy problems where systems behavior, reliability, and clear abstractions matter. Day to day that means Go, Kubernetes, and practical tooling — while still shipping web interfaces with React when the product needs it.
+I enjoy problems where systems behavior, reliability, and clear abstractions matter. Day to day that means Go, Kubernetes, practical tooling, and building experience in Rust codebases, while still shipping web interfaces with React when the product needs it.
 
 <br/>
 
@@ -39,7 +39,7 @@ I enjoy problems where systems behavior, reliability, and clear abstractions mat
 
 | I have | I'm learning |
 | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,react,java,go,git,github,vscode,npm&perline=5" /> | <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,python,githubactions&perline=5" /> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,react,java,go,git,github,vscode,npm&perline=5" /> | <img src="https://skillicons.dev/icons?i=rust,docker,kubernetes,linux,python,githubactions&perline=5" /> |
 
 
 
@@ -53,10 +53,9 @@ I enjoy problems where systems behavior, reliability, and clear abstractions mat
       <h3>
         <a href="https://github.com/Krishiv-Mahajan/LogMorph">LogMorph</a>
       </h3>
-      <p>Adaptive log processing and normalization platform that detects schema drift, automatically adapts to log format changes, and uses AI-assisted escalation for unknown formats.</p>
+      <p>A framework for ingesting, parsing, and normalizing logs.</p>
       <p>
         <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img src="https://img.shields.io/badge/-AI-F59E0B?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -111,9 +110,9 @@ I enjoy problems where systems behavior, reliability, and clear abstractions mat
 
 ## Engineering Direction
 
-- **Open Source:** LFX Mentee (2026 Term 1) on Karmada; contributing to cloud-native multi-cluster projects.
+- **Open Source:** Completed CNCF LFX Mentorship (2026 Term 1) with Karmada; interested in cloud-native multi-cluster projects.
 - **Cloud Native:** Exploring Kubernetes, workload orchestration, and reliable distributed systems tooling.
-- **Language Focus:** Writing Go for cloud-native work and JavaScript/React when building product interfaces.
+- **Language Focus:** Writing Go for cloud-native work, developing Rust experience, and using JavaScript/React for product interfaces.
 - **Goal:** Grow into systems engineering through real open source contributions and shipped tooling.
 
 <br/>
