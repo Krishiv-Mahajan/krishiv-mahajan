@@ -1,118 +1,135 @@
-<!-- markdownlint-disable MD033 -->
 <div align="center">
 
-<img src="assets/banner.png?v=1" width="100%" alt="Krishiv Mahajan"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1D26,35:12343B,70:2D5A63,100:F29F05&height=240&section=header&text=Krishiv%20Mahajan&fontSize=64&fontColor=F8F7F2&animation=fadeIn&stroke=000000&strokeWidth=1&desc=Full%20Stack%20Developer%20%7C%20Open%20Source%20Learner&descAlignY=68&descSize=18" alt="Krishiv Mahajan Banner" />
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishiv-mahajan/)
+[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MahajanKri77158)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahajankrishiv10@gmail.com)
 
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31erqnlke6d2da4dqheqrdgyim54&redirect=true">
-        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31erqnlke6d2da4dqheqrdgyim54&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&mode=dark&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=false" alt="Spotify Now Playing"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <h3>Connect :)</h3>
-      <a href="https://www.linkedin.com/in/krishiv-mahajan/">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-      </a>
-      &nbsp;
-      <a href="https://x.com/MahajanKri77158">
-        <img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-      </a>
-    </td>
-  </tr>
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1300&color=F29F05&center=true&vCenter=true&width=760&lines=Building+Useful+Web+Apps;Practicing+DSA+Daily;Exploring+Systems+%26+DevOps;Open+Source+Collaboration+Mode%3A+ON" alt="Typing Intro" />
+
+</div>
+
+---
+
+## Build. Learn. Repeat.
+
+Computer Science student from Pune focused on web products, problem solving, and open source growth.
+
+- Building frontend-first apps with React and modern JavaScript.
+- Practicing DSA consistently in Java.
+- Expanding systems and DevOps knowledge with Docker, Go, Linux, and Python.
+- Looking to collaborate on practical open source projects.
+
+---
+
+## Snapshot
+
+```ts
+const krishiv = {
+  location: "Pune, Maharashtra, India",
+  role: "Computer Science Student",
+  focusNow: ["Web Development", "DSA", "Open Source"],
+  levelingUpIn: ["Docker", "Go", "Linux", "Python"],
+  principle: "Ship useful things, then improve them fast.",
+};
+```
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,java,docker,go,linux,python,git,github,vscode,npm&perline=7" alt="Tech Stack Icons" />
+
+</div>
+
+---
+
+## Current Focus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Shipping
+
+- Responsive, modern web interfaces
+- Clean component-based React code
+- Real project features, not only demos
+
+</td>
+<td width="50%" valign="top">
+
+### Growing
+
+- Better system design intuition
+- Stronger DevOps fundamentals
+- Consistent open source contributions
+
+</td>
+</tr>
 </table>
 
+---
 
+## GitHub Activity
 
-## About
+<div align="center">
 
-Focused on open source infrastructure and cloud-native tooling. I completed the CNCF LFX Mentorship (2026 Term 1) with Karmada, working closer to Kubernetes multi-cluster orchestration than typical application CRUD.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishiv-Mahajan&bg_color=0b1d26&color=f29f05&line=4fc3c8&point=f8f7f2&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
-I enjoy problems where systems behavior, reliability, and clear abstractions matter. Day to day that means Go, Kubernetes, practical tooling, and building experience in Rust codebases, while still shipping web interfaces with React when the product needs it.
+</div>
 
-<br/>
+---
 
-## Technical Stack
+## Space Invader Contribution Graph
 
-| I have | I'm learning |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,react,java,go,git,github,vscode,npm&perline=5" /> | <img src="https://skillicons.dev/icons?i=rust,docker,kubernetes,linux,python,githubactions&perline=5" /> |
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/Krishiv-Mahajan/krishiv-mahajan/output/pacman-contribution-graph-dark.svg" alt="Pacman Space Invader Contribution Graph (Dark)" />
 
+</div>
 
-<br/>
+---
 
-## Projects
+## Highlights
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Krishiv-Mahajan/LogMorph">LogMorph</a>
-      </h3>
-      <p>A framework for ingesting, parsing, and normalizing logs.</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Krishiv-Mahajan/Payment-Recovery-Opportunity-Engine">Payment Recovery Engine</a>
-      </h3>
-      <p>AI-powered payment recovery system that identifies failed-payment opportunities, predicts recovery likelihood, selects the right action, and executes bounded recovery workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/-AI-F59E0B?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Krishiv-Mahajan/Revenue-degradation-recovery">Revenue Degradation Recovery</a>
-      </h3>
-      <p>Tooling around revenue degradation signals — detecting drops early and supporting practical remediation paths for recovery-focused workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Krishiv-Mahajan/Frontend_assignments">Frontend Assignments</a>
-      </h3>
-      <p>Hands-on frontend practice building responsive interfaces and component-based React patterns with a focus on shipping clean UI.</p>
-      <p>
-        <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      </p>
-    </td>
-  </tr>
-</table>
+- Completed multiple web development projects end-to-end.
+- Maintained a steady learning and coding rhythm.
+- Built practical solutions with a user-first mindset.
+- Continuously exploring open source collaboration opportunities.
 
-<br/>
+---
 
-## Activity
+## Lets Build Something Useful
 
-<table width="100%">
-  <tr>
-    <td align="center">
-      <img src="profile-3d-contrib/profile-night-view.svg" alt="3D Profile Activity"/>
-    </td>
-  </tr>
+Open to internship opportunities, collaboration, and open source work.
 
-</table>
+<div align="center">
 
-<br/>
+[![Collaborate](https://img.shields.io/badge/Lets_Collaborate-12343B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Krishiv-Mahajan)
+[![Hire Me](https://img.shields.io/badge/Internship_Ready-F29F05?style=for-the-badge&logo=readthedocs&logoColor=black)](mailto:mahajankrishiv10@gmail.com)
 
+</div>
 
-## Engineering Direction
+---
 
-- **Open Source:** Completed CNCF LFX Mentorship (2026 Term 1) with Karmada; interested in cloud-native multi-cluster projects.
-- **Cloud Native:** Exploring Kubernetes, workload orchestration, and reliable distributed systems tooling.
-- **Language Focus:** Writing Go for cloud-native work, developing Rust experience, and using JavaScript/React for product interfaces.
-- **Goal:** Grow into systems engineering through real open source contributions and shipped tooling.
+<div align="center">
 
-<br/>
+![](https://komarev.com/ghpvc/?username=Krishiv-Mahajan&color=1d9bf0&style=flat-square&label=Profile+Views)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F29F05,100:12343B&height=120&section=footer" alt="Footer Banner" />
+
+"Code is like humor. When you have to explain it, it is bad." - Cory House
+
+</div>
