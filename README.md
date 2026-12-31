@@ -22,7 +22,7 @@
 
 ## Build. Learn. Repeat.
 
-Computer Science student from Pune focused on web products, problem solving, and open source growth.
+Backend and cloud-native developer, CNCF LFX mentee with Karmada, and open-source contributor to Kyverno. I work with Go, Kubernetes, TypeScript and Python.
 
 - Building frontend-first apps with React and modern JavaScript.
 - Practicing DSA consistently in Java.
